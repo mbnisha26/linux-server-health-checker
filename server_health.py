@@ -24,6 +24,7 @@ print ("Disk usage:", disk.percent, "%")
 
 print("Health check completed")
 
+disk= psutil.disk_usage('/')
 print("Disk Usage:", disk.percent, "%")
 
 #Server health alerts
