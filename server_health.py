@@ -1,5 +1,5 @@
 import platform
-import osutil
+import psutil
 
 print("===== SERVER HEALTH CHECKER =====")
 
