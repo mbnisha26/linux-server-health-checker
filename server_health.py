@@ -15,7 +15,7 @@ print("CPU usage :", cpu_usage, "%")
 memory= psutil.virtual_memory()
 print("Memory Usage:", memory.percent,"%")
 # Check disk usage
-disk= psutil.disk_usage('/')
+disk_usage= psutil.disk_usage('/')
 
 #check disk usage
 disk= psutil.disk_usage('/')
