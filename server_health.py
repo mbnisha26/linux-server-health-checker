@@ -32,7 +32,6 @@ print("\n===== HEALTH STATUS =====")
 
 if cpu_usage> 80:
     print ("WARNING: High CPU usage!")
-
 else:
     print("CPU status: HEALTHY")
 
