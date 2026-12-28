@@ -43,6 +43,6 @@ else:
 if disk.percent>80:
     print("WARNING: High disk usage!")
 else:
-    print("Disk Status: Healthy")
+    print("Disk Status: HEALTHY")
 
 print("=== Health Check Completed ===")
