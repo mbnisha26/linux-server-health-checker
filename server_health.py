@@ -12,7 +12,7 @@ cpu_usage= psutil.cpu_percent(interval=1)
 print("CPU usage :", cpu_usage, "%")
 
 #Check memoy usae
-memory= psuttil.virrtual_memory()
-prin("Memorry Usagge:", memory.percent,"%")
+memory= psutil.virtual_memory()
+print("Memory Usage:", memory.percent,"%")
 
 print("Health check completed")
